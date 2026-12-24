@@ -3,7 +3,7 @@ name: Save forecast and readings
 on:
   schedule:
     # Every two hours, because GitHub can start a schedule many hours late. See the README.
-    - cron: "17 */2 * * *"
+    - cron: "43 */2 * * *"
   workflow_dispatch:
 
 permissions:
