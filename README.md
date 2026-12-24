@@ -106,3 +106,5 @@ uv run ruff check .
 ## Later
 
 A page that compares the forecasts with the readings.
+
+Written in December 2026. The sample profile is invented. An AI assistant helped to build it.
