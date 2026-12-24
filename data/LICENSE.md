@@ -15,3 +15,5 @@ Changes: ten places and three days were selected, and the highest value of each 
 the [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/) of Iowa State University, which
 [puts its material in the public domain](https://mesonet.agron.iastate.edu/disclaimer.php).
 Please give credit to the Iowa Environmental Mesonet.
+
+**The files in `tests/replies`** are one saved reply of each service, under the same terms.
