@@ -58,3 +58,4 @@ saved_at,kind,city,run,day,high,hours_missing,hourly,status,reason
 2026-12-24T21:29:53Z,reading,Nagpur,,2026-12-24,29.0,,,ok,
 2026-12-24T21:29:53Z,reading,Patna,,2026-12-24,25.0,,,ok,
 2026-12-24T21:29:53Z,so_far,Bengaluru,,2026-12-24,27.0,04:30,,ok,
+2026-12-25T02:45:36Z,reading,Bengaluru,,2026-12-24,27.0,04:30,,ok,
